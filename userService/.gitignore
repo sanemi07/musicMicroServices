@@ -1,0 +1,107 @@
+# =========================
+# OS / Editor junk files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Node.js
+# =========================
+node_modules/
+dist/
+build/
+.cache/
+.next/
+out/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+*.sqlite3
+
+# =========================
+# Java
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.ipr
+*.iws
+.idea/
+target/
+
+# =========================
+# VS Code / JetBrains
+# =========================
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.idea/
+*.swp
+
+# =========================
+# Others
+# =========================
+coverage/
+*.tmp
+*.bak
+*.pid
+*.seed
+*.cover
+*.orig
+*.rej
+*.swo
+*.swp
+
+# Local database / caches
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Mac / Linux / Windows extras
+# =========================
+*.out
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.class
+*.com
+*.msi
+*.bat
+*.cmd
